@@ -1,0 +1,227 @@
+{
+    "Language updated successfully": "تم تحديث اللغة بنجاح",
+    "A reset link will be sent if the account exists.": "سيتم إرسال رابط إعادة التعيين إذا كان الحساب موجوداً.",
+    "auth": {
+        "failed": "بيانات الاعتماد هذه لا تتطابق مع سجلاتنا.",
+        "throttle": "عدد محاولات تسجيل الدخول كثير جداً. الرجاء المحاولة مرة أخرى بعد :seconds ثانية."
+    },
+    "nav": {
+        "platform": "المنصة",
+        "dashboard": "لوحة التحكم",
+        "repository": "المستودع",
+        "documentation": "الوثائق",
+        "settings": "الإعدادات",
+        "log_out": "تسجيل الخروج",
+        "profile": "الملف الشخصي",
+        "password": "كلمة المرور",
+        "two_factor_auth": "المصادقة الثنائية",
+        "appearance": "المظهر"
+    },
+    "language": {
+        "change": "تغيير اللغة"
+    },
+    "appearance": {
+        "light": "فاتح",
+        "dark": "داكن",
+        "system": "النظام",
+        "toggle_theme": "تبديل المظهر"
+    },
+    "two_factor": {
+        "enabled_title": "تم تفعيل المصادقة الثنائية",
+        "enabled_description": "تم تفعيل المصادقة الثنائية. امسح رمز QR أو أدخل مفتاح الإعداد في تطبيق المصادقة الخاص بك.",
+        "verify_title": "تحقق من رمز المصادقة",
+        "verify_description": "أدخل الرمز المكون من 6 أرقام من تطبيق المصادقة الخاص بك",
+        "enable_title": "تفعيل المصادقة الثنائية",
+        "enable_description": "لإنهاء تفعيل المصادقة الثنائية، امسح رمز QR أو أدخل مفتاح الإعداد في تطبيق المصادقة الخاص بك",
+        "recovery_codes": {
+            "view": "عرض رموز الاسترداد",
+            "hide": "إخفاء رموز الاسترداد",
+            "label": "رموز الاسترداد",
+            "loading": "جاري تحميل رموز الاسترداد"
+        },
+        "continue": "متابعة",
+        "close": "إغلاق"
+    },
+    "account": {
+        "delete_title": "حذف الحساب",
+        "delete_description": "حذف حسابك وجميع موارده",
+        "delete_button": "حذف الحساب",
+        "delete_warning": "تحذير",
+        "delete_warning_text": "يرجى المتابعة بحذر، لا يمكن التراجع عن هذا الإجراء.",
+        "delete_confirm_title": "هل أنت متأكد من أنك تريد حذف حسابك؟",
+        "delete_confirm_description": "بمجرد حذف حسابك، سيتم أيضًا حذف جميع موارده وبياناته نهائيًا. يرجى إدخال كلمة المرور الخاصة بك لتأكيد رغبتك في حذف حسابك نهائيًا.",
+        "password": "كلمة المرور",
+        "password_placeholder": "كلمة المرور"
+    },
+    "error": {
+        "something_went_wrong": "حدث خطأ ما."
+    },
+    "common": {
+        "auth": {
+            "login": "تسجيل الدخول",
+            "login_description": "تسجيل الدخول إلى حسابك",
+            "register_description": "إنشاء حساب",
+            "sign_up": "التسجيل",
+            "create_account": "إنشاء حساب",
+            "email_label": "البريد الإلكتروني",
+            "email_placeholder": "email@example.com",
+            "password_label": "كلمة المرور",
+            "password_placeholder": "كلمة المرور",
+            "confirm_password_label": "تأكيد كلمة المرور",
+            "confirm_password_placeholder": "تأكيد كلمة المرور",
+            "full_name_placeholder": "الاسم الكامل",
+            "forgot_password": "نسيت كلمة المرور؟",
+            "forgot_password_description": "نسيت كلمة المرور؟ لا مشكلة. فقط أخبرنا بعنوان بريدك الإلكتروني وسنرسل لك رابط إعادة تعيين كلمة المرور الذي سيسمح لك باختيار كلمة مرور جديدة.",
+            "dont_have_account": "ليس لديك حساب؟",
+            "already_have_account": "لديك حساب بالفعل؟",
+            "email_password_reset_link": "إرسال رابط إعادة تعيين كلمة المرور",
+            "reset_password": "إعادة تعيين كلمة المرور",
+            "reset_password_description": "إعادة تعيين كلمة المرور الخاصة بك",
+            "confirm_password": "تأكيد كلمة المرور",
+            "confirm_password_description": "هذه منطقة آمنة من التطبيق. يرجى تأكيد كلمة المرور الخاصة بك قبل المتابعة.",
+            "verify_email_description": "شكرًا لتسجيلك! قبل البدء، هل يمكنك التحقق من عنوان بريدك الإلكتروني بالنقر على الرابط الذي أرسلناه إليك للتو؟ إذا لم تستلم البريد الإلكتروني، سنرسل لك رسالة أخرى بكل سرور.",
+            "verification_link_sent": "تم إرسال رابط تحقق جديد إلى عنوان البريد الإلكتروني الذي قدمته أثناء التسجيل.",
+            "resend_verification_email": "إعادة إرسال بريد التحقق",
+            "logout": "تسجيل الخروج",
+            "recovery_code": "رمز الاسترداد",
+            "recovery_code_description": "أدخل أحد رموز الاسترداد الطارئة الخاصة بك",
+            "use_authentication_code": "استخدم رمز المصادقة",
+            "authentication_code": "رمز المصادقة",
+            "authentication_code_description": "أدخل الرمز المكون من 6 أرقام من تطبيق المصادقة الخاص بك",
+            "use_recovery_code": "استخدم رمز الاسترداد",
+            "continue": "متابعة",
+            "or_you_can": "أو يمكنك"
+        }
+    },
+    "pages": {
+        "dashboard": {
+            "title": "لوحة التحكم"
+        },
+        "settings": {
+            "profile": {
+                "title": "إعدادات الملف الشخصي",
+                "information_title": "معلومات الملف الشخصي",
+                "information_description": "قم بتحديث اسمك وعنوان بريدك الإلكتروني",
+                "name_label": "الاسم",
+                "name_placeholder": "الاسم الكامل",
+                "email_label": "البريد الإلكتروني",
+                "email_placeholder": "البريد الإلكتروني",
+                "email_unverified": "عنوان بريدك الإلكتروني غير مُحقق.",
+                "resend_verification": "انقر هنا لإعادة إرسال رسالة التحقق.",
+                "verification_sent": "تم إرسال رابط تحقق جديد إلى عنوان بريدك الإلكتروني.",
+                "saved": "تم الحفظ"
+            },
+            "password": {
+                "title": "إعدادات كلمة المرور",
+                "update_title": "تحديث كلمة المرور",
+                "update_description": "تأكد من أن حسابك يستخدم كلمة مرور طويلة وعشوائية للبقاء آمنًا",
+                "current_password": "كلمة المرور الحالية",
+                "current_password_placeholder": "كلمة المرور الحالية",
+                "new_password": "كلمة المرور الجديدة",
+                "new_password_placeholder": "كلمة المرور الجديدة",
+                "confirm_password": "تأكيد كلمة المرور",
+                "confirm_password_placeholder": "تأكيد كلمة المرور",
+                "save_button": "حفظ كلمة المرور"
+            },
+            "appearance": {
+                "title": "إعدادات المظهر",
+                "description": "قم بتحديث إعدادات مظهر حسابك"
+            },
+            "layout": {
+                "title": "الإعدادات",
+                "description": "إدارة ملفك الشخصي وإعدادات حسابك"
+            },
+            "two_factor_page": {
+                "title": "المصادقة الثنائية",
+                "description": "إدارة إعدادات المصادقة الثنائية الخاصة بك",
+                "enabled_badge": "مفعّل",
+                "disabled_badge": "معطّل",
+                "enabled_description": "مع تفعيل المصادقة الثنائية، سيُطلب منك رمز آمن وعشوائي أثناء تسجيل الدخول، والذي يمكنك الحصول عليه من تطبيق مدعوم بـ TOTP على هاتفك.",
+                "disabled_description": "عندما تقوم بتفعيل المصادقة الثنائية، سيُطلب منك رمز آمن أثناء تسجيل الدخول. يمكن الحصول على هذا الرمز من تطبيق مدعوم بـ TOTP على هاتفك.",
+                "disable_button": "تعطيل المصادقة الثنائية",
+                "enable_button": "تفعيل المصادقة الثنائية",
+                "continue_setup": "متابعة الإعداد"
+            },
+            "common": {
+                "save": "حفظ",
+                "saved": "تم الحفظ"
+            }
+        },
+        "auth": {
+            "login": {
+                "title": "تسجيل الدخول",
+                "heading": "تسجيل الدخول إلى حسابك",
+                "email_label": "البريد الإلكتروني",
+                "email_placeholder": "email@example.com",
+                "password_label": "كلمة المرور",
+                "password_placeholder": "كلمة المرور",
+                "remember_me": "تذكرني"
+            },
+            "register": {
+                "title": "التسجيل",
+                "heading": "إنشاء حساب",
+                "name_label": "الاسم"
+            },
+            "forgot_password": {
+                "title": "نسيت كلمة المرور",
+                "email_label": "البريد الإلكتروني",
+                "email_placeholder": "email@example.com",
+                "return_text": "أو، العودة إلى"
+            },
+            "reset_password": {
+                "title": "إعادة تعيين كلمة المرور",
+                "email_label": "البريد الإلكتروني",
+                "password_label": "كلمة المرور",
+                "password_placeholder": "كلمة المرور",
+                "confirm_password_placeholder": "تأكيد كلمة المرور"
+            },
+            "confirm_password": {
+                "title": "تأكيد كلمة المرور",
+                "heading": "أكد كلمة المرور الخاصة بك",
+                "password_label": "كلمة المرور",
+                "password_placeholder": "كلمة المرور"
+            },
+            "verify_email": {
+                "title": "التحقق من البريد الإلكتروني",
+                "heading": "تحقق من البريد الإلكتروني"
+            },
+            "two_factor_challenge": {
+                "title": "المصادقة الثنائية",
+                "recovery_code_placeholder": "أدخل رمز الاسترداد"
+            }
+        }
+    },
+    "ui": {
+        "carousel": {
+            "previous_slide": "الشريحة السابقة",
+            "next_slide": "الشريحة التالية"
+        },
+        "pagination": {
+            "go_to_previous": "الانتقال إلى الصفحة السابقة",
+            "go_to_next": "الانتقال إلى الصفحة التالية",
+            "previous": "السابق",
+            "next": "التالي",
+            "more_pages": "المزيد من الصفحات",
+            "label": "ترقيم الصفحات"
+        },
+        "breadcrumb": {
+            "label": "مسار التنقل",
+            "more": "المزيد"
+        },
+        "command": {
+            "title": "لوحة الأوامر",
+            "description": "ابحث عن أمر للتنفيذ..."
+        },
+        "sidebar": {
+            "title": "الشريط الجانبي",
+            "description": "يعرض الشريط الجانبي للجوال.",
+            "toggle": "تبديل الشريط الجانبي"
+        },
+        "dialog": {
+            "close": "إغلاق"
+        },
+        "sheet": {
+            "close": "إغلاق"
+        }
+    }
+}
